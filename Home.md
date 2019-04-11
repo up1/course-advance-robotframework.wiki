@@ -1,11 +1,19 @@
 # Software Requirements
-* [Python 2.7.15](https://www.python.org/downloads/)
+* [Python 2.7 หรือ 3.x](https://www.python.org/downloads/)
 * [Visual Studio Code](https://code.visualstudio.com/)
 
 # Install robotframework
 ```
 $pip install robotframework
 $pip install robotframework-seleniumlibrary
+```
+ตรวจสอบการติดตั้งด้วยคำสั่ง
+```
+$robot
+
+แสดงผลดังนี้
+[ ERROR ] Expected at least 1 argument, got 0.
+Try --help for usage information.
 ```
 
 # Continuous Integration Server
