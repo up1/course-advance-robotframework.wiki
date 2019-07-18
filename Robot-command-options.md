@@ -1,4 +1,7 @@
 ```
+# Send data from command line
+$robot -v key1:value1 -v key2:value2 . file.robot
+
 # Add timestamp to output/log/report files
 $robot -T try_to_fail.robot
 
