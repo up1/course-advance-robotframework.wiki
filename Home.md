@@ -20,5 +20,9 @@ Try --help for usage information.
 * [Jenkins](http://mirrors.jenkins.io/war-stable/latest/jenkins.war)
 * [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
+# Continuous Testing
+* [Selenium Grid](https://www.seleniumhq.org/docs/07_selenium_grid.jsp)
+* [Pabot](https://github.com/mkorpela/pabot)
+
 # Version Control System
 * [Git](https://git-scm.com/)
