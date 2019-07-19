@@ -1,4 +1,6 @@
 ## Custom node config
+
+File = chromeonly.json
 ```
 {
   "capabilities":
