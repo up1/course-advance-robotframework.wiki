@@ -1,3 +1,4 @@
+## Robot command
 ```
 # Send data from command line
 $robot -v key1:value1 -v key2:value2 file.robot
@@ -20,4 +21,10 @@ $robot --exitonfailure try_to_fail.robot
 # Combine
 $robot --randomize all --exitonfailure *.robot
 
+```
+
+## Pabot command
+```
+$robot flow_dress_sorting.robot
+$pabot --testlevelsplit flow_dress_sorting.robot
 ```
