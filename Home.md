@@ -1,5 +1,5 @@
 # Software Requirements
-* [Python 2.7 หรือ 3.x](https://www.python.org/downloads/)
+* [Python 3.x](https://www.python.org/downloads/)
 * [Visual Studio Code](https://code.visualstudio.com/)
 
 # Install robotframework
