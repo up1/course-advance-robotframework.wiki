@@ -18,7 +18,7 @@ Try --help for usage information.
 
 # Continuous Integration Server
 * [Jenkins](http://mirrors.jenkins.io/war-stable/latest/jenkins.war)
-* [JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* [JDK 11](https://www.oracle.com/java/technologies/javase/jdk11-archive-downloads.html)
 
 # Continuous Testing
 * [Selenium Grid](https://www.seleniumhq.org/docs/07_selenium_grid.jsp)
