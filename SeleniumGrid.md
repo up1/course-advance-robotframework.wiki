@@ -28,3 +28,5 @@ Open with selenium grid
     ...  remote_url=http://localhost:4444/wd/hub
     ...  desired_capabilities=browserName:chrome
 ```
+
+## Working with Docker :: [Selenium Grid](https://github.com/SeleniumHQ/docker-selenium)
