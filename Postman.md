@@ -1,4 +1,5 @@
 ## Write test cases in postman
+* [JSON Schema](https://json-schema.org/understanding-json-schema/reference/object.html)
 ```
 pm.test("Status code is 200", function () {
     pm.response.to.have.status(200);
