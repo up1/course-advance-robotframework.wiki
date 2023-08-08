@@ -54,7 +54,9 @@ To get available options for a command:
 * [Pabot](https://github.com/mkorpela/pabot)
 
 ### Create your library
+* [Random email](Random-email)
 * [Share Keywords With Resource Files](Share-Keywords-With-Resource-Files)
 * [Share Keywords With Custom Libraries](Share-Keywords-WithCustom-Libraries)
 * [Working with Data Driver library](Working-with-Data-Driver-library)
+
 
