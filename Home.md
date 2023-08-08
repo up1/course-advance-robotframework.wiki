@@ -53,3 +53,7 @@ To get available options for a command:
 * [Selenium Grid](https://www.seleniumhq.org/docs/07_selenium_grid.jsp)
 * [Pabot](https://github.com/mkorpela/pabot)
 
+### Create your library
+* [Share Keywords With Resource Files](Share Keywords With Resource Files)
+* [Share Keywords With Custom Libraries](Share Keywords With Custom Libraries)
+
