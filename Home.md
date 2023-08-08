@@ -54,6 +54,6 @@ To get available options for a command:
 * [Pabot](https://github.com/mkorpela/pabot)
 
 ### Create your library
-* [Share Keywords With Resource Files](Share Keywords With Resource Files)
-* [Share Keywords With Custom Libraries](Share Keywords With Custom Libraries)
+* [Share Keywords With Resource Files](Share-Keywords-With-Resource-Files)
+* [Share Keywords With Custom Libraries](Share-Keywords-WithCustom-Libraries)
 
