@@ -126,3 +126,8 @@ Add Employee
     Should Be Equal    ${output}    ['FNAME LNAME']
     [Teardown]    Clear Employees List
 ```
+
+## Step 5 :: Generate library document with libdoc
+```
+$python3 -m robot.libdoc -f html employee.resource employee.html
+```
