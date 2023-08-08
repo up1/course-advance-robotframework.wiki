@@ -1,0 +1,1 @@
+# Share Keywords With Resource Files
